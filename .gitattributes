@@ -1,0 +1,4 @@
+* text=auto eol=lf
+install/*.html linguist-generated
+guide/*.html linguist-generated
+sitemap.xml linguist-generated

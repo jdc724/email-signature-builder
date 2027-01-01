@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accessible Email Signatures: A Practical Guide</title>
+<meta name="description" content="How to make an email signature that works with screen readers, dark mode, phones and blocked pictures. Covers text, contrast, pictures and links.">
+<link rel="canonical" href="https://jdc724.github.io/email-signature-builder/guide/">
+<meta name="theme-color" content="#451a3a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Email Signature Builder">
+<meta property="og:title" content="Accessible Email Signatures: A Practical Guide">
+<meta property="og:description" content="How to make an email signature that works with screen readers, dark mode, phones and blocked pictures. Covers text, contrast, pictures and links.">
+<meta property="og:url" content="https://jdc724.github.io/email-signature-builder/guide/">
+<meta property="og:image" content="https://jdc724.github.io/email-signature-builder/assets/img/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sample email signature beside the words Email Signature Builder">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","name":"Email signatures that everyone can read","description":"How to make an email signature that works with screen readers, dark mode, phones and blocked pictures. Covers text, contrast, pictures and links.","url":"https://jdc724.github.io/email-signature-builder/guide/","inLanguage":"en","dateModified":"2027-01-01","isPartOf":{"@type":"WebSite","name":"Email Signature Builder","url":"https://jdc724.github.io/email-signature-builder/"},"license":"https://creativecommons.org/licenses/by/4.0/","headline":"Email signatures that everyone can read"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jdc724.github.io/email-signature-builder/"},{"@type":"ListItem","position":2,"name":"Accessible signatures","item":"https://jdc724.github.io/email-signature-builder/guide/"}]}]}</script>
+<link rel="stylesheet" href="../assets/css/app.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<a class="brand" href="../">Email signature builder</a>
+<nav aria-label="Main"><ul><li><a href="../#build">Build</a></li><li><a href="../#saved">My signatures</a></li><li><a href="../#staff">Staff list</a></li><li><a href="../install/">Add to email</a></li><li><a href="../guide/" aria-current="page">Accessible signatures</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1">
+<div class="hero">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Accessible signatures</li></ol></nav>
+<h1>Email signatures that everyone can read</h1>
+<p>Use these tips in any mail program, with or without the builder.</p>
+<a class="cta" href="../#build">Build a signature</a>
+</div>
+<div class="doc">
+<section aria-labelledby="why-it-matters"><h2 id="why-it-matters">Why it matters</h2>
+<p>Your signature goes out with every message, often to someone who needs to reach you quickly. Some readers use a screen reader, magnify the page, or have pictures turned off. A few lines of real text work for all of them.</p></section>
+<section aria-labelledby="text"><h2 id="text">Text</h2>
+<ul class="ticks">
+<li><strong>Don’t use one big picture.</strong> Screen readers can’t read the words in it, phone numbers can’t be tapped, and it disappears when pictures are blocked.</li>
+<li><strong>Use 11 point (15 pixel) text or larger</strong> where you can, in a plain font. Skip script fonts.</li>
+<li><strong>Write words, not symbols.</strong> “Phone” is clearer than a handset icon or the letter P.</li>
+<li><strong>Use normal capitals.</strong> All capitals are harder to read, and a screen reader may spell them out.</li>
+<li><strong>Keep it short.</strong> In a long thread, every signature is read again and again. Use a shorter one for replies.</li>
+</ul></section>
+<section aria-labelledby="color"><h2 id="color">Color</h2>
+<ul class="ticks">
+<li><strong>Check the contrast.</strong> WCAG 2.1 AA asks for at least 4.5 to 1 for normal text. Light gray, orange and bright green often fail on white.</li>
+<li><strong>Underline links.</strong> Color alone doesn’t show everyone what can be selected.</li>
+<li><strong>Look at it in dark mode.</strong> Mail programs change colors by themselves. A dark logo with a clear background can vanish, so give it a white background or a light outline.</li>
+</ul></section>
+<section aria-labelledby="pictures"><h2 id="pictures">Pictures</h2>
+<ul class="ticks">
+<li><strong>Use one at most,</strong> such as a small logo or a photo.</li>
+<li><strong>Describe it.</strong> Write what it is, such as “Cedar County Health Department logo”. Don’t write “logo” alone or leave a file name.</li>
+<li><strong>Repeat any words in the logo as text.</strong></li>
+<li><strong>Don’t use moving pictures.</strong> They distract, and they can’t be paused in an email.</li>
+</ul></section>
+<section aria-labelledby="links"><h2 id="links">Links</h2>
+<ul class="ticks">
+<li><strong>Say where each link goes.</strong> “Find a vaccine clinic” makes sense on its own. “Click here” doesn’t.</li>
+<li><strong>Write out social links.</strong> “LinkedIn” as a word is easier to find and tap than a tiny icon.</li>
+<li><strong>Choose a few.</strong> Three good links beat eight that nobody uses.</li>
+</ul></section>
+<section aria-labelledby="layout"><h2 id="layout">Layout</h2>
+<ul class="ticks">
+<li><strong>Keep a sensible reading order.</strong> Screen readers go from left to right and top to bottom, one table cell at a time.</li>
+<li><strong>Mark layout tables.</strong> Email still needs tables for columns. The code <code>role="presentation"</code> tells screen readers that a table isn’t data. This builder adds it.</li>
+<li><strong>Check a phone.</strong> Side-by-side columns get tight on a narrow screen.</li>
+</ul></section>
+<section aria-labelledby="notices"><h2 id="notices">Notices</h2>
+<p>Ask whether you need one. Long legal notices are rarely read, and a screen reader may read them aloud in every message. If your organization requires one, use its approved wording and put it last. The notices in this builder are plain language examples, not legal advice.</p></section>
+<section aria-labelledby="test-it"><h2 id="test-it">Test it</h2>
+<ol class="do">
+<li>Send a message to yourself and to a coworker who uses a different mail program.</li>
+<li>Open it on a phone, and in dark mode.</li>
+<li>Try every link and phone number.</li>
+<li>Turn off pictures and check that nothing important is missing.</li>
+<li>Listen to it with a screen reader. NVDA is free for Windows, and VoiceOver comes with Apple devices.</li>
+</ol></section>
+</div>
+</main>
+<nav class="browse" aria-labelledby="browse-h"><h2 id="browse-h">Add your signature to</h2><ul>
+<li><a href="../install/new-outlook-and-web.html">New Outlook and Outlook on the web</a></li>
+<li><a href="../install/classic-outlook.html">Classic Outlook for Windows</a></li>
+<li><a href="../install/outlook-for-mac.html">Outlook for Mac</a></li>
+<li><a href="../install/gmail.html">Gmail</a></li>
+<li><a href="../install/apple-mail.html">Apple Mail on a Mac</a></li>
+<li><a href="../install/iphone-and-ipad.html">Mail on iPhone and iPad</a></li>
+</ul></nav>
+<footer>
+<p>This is an independent project. It isn’t affiliated with Microsoft, Google or Apple. The people and organizations in the examples are invented.</p>
+<p>Content last reviewed <time datetime="2027-01-01">January 1, 2027</time>. Guides are free to reuse with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Signatures you build are yours to use without credit.</p>
+<nav aria-label="Footer"><ul><li><a href="../">Signature builder</a></li><li><a href="https://github.com/jdc724/email-signature-builder">Source code on GitHub</a></li><li><a href="https://github.com/jdc724/email-signature-builder/issues/new/choose">Report a problem</a></li></ul></nav>
+</footer>
+<aside class="connect" id="connect" aria-label="Connect with John Corbin" hidden>
+<img src="../assets/img/john-corbin.jpg" alt="John Corbin" width="72" height="72">
+<div><p><strong>The most underrated skill in public health is networking.</strong></p>
+<p>Connect with me on LinkedIn!</p>
+<a href="https://www.linkedin.com/in/johnathonc" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M19 8v6M16 11h6"/></svg>Connect<span class="vh"> with John Corbin on LinkedIn (opens in a new tab)</span></a></div>
+<button type="button" id="connect-close"><span class="vh">Close this message</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg></button>
+</aside>
+<script src="../assets/js/connect.js" defer></script>
+</body>
+</html>

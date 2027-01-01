@@ -1,0 +1,30 @@
+name: Report a problem
+description: Something is broken, out of date or hard to use
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please use made-up details, not your real phone number or email address. Anyone who can see this repository can read issues.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - The signature looks wrong in an email
+        - The steps for my mail program are out of date
+        - Accessibility barrier
+        - Something else does not work
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Mail program, browser, device and any assistive technology
+      placeholder: Classic Outlook on Windows, Edge, NVDA
