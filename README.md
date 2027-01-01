@@ -6,6 +6,8 @@
 
 Create professional HTML email signatures that everyone can read.
 
+**[Open the signature builder](https://jdc724.github.io/email-signature-builder/)**
+
 ![The builder. A live preview of a signature is beside choices for its layout and color.](assets/img/screenshot-build.png)
 
 ## What it does
